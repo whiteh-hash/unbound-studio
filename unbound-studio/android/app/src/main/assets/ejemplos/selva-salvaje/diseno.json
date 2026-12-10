@@ -1,0 +1,33 @@
+{
+	"version": 1,
+	"ficha": {
+		"nombre": "Selva Salvaje",
+		"logo": "logo.png",
+		"orientacion": "horizontal",
+		"plantilla": "supervivencia_mundo_abierto",
+		"genero": "supervivencia",
+		"camara": "tercera_persona",
+		"calidad": "media",
+		"idiomas": ["es", "en"],
+		"menu": {"color": "#e0a23a"}
+	},
+	"plantilla": "supervivencia_mundo_abierto",
+	"mundo": {"tamano": 512, "bioma": "selva"},
+	"recursos": ["madera", "piedra"],
+	"recetas": {
+		"muro_madera": {"madera": 5, "piedra": 2},
+		"refugio": {"madera": 20, "piedra": 8}
+	},
+	"jugador": {"velocidad": 5.0, "salud": 100},
+	"animales": [
+		{"especie": "tigre", "comportamiento": "acechador", "cantidad": 4},
+		{"especie": "leon", "comportamiento": "manada", "cantidad": 3}
+	],
+	"objetivo": {"tipo": "construir", "receta": "refugio", "cantidad": 1, "descripcion": "Construye un refugio"},
+	"assets": [
+		{"id": "suelo_selva", "tipo": "textura"},
+		{"id": "tigre", "tipo": "animal_animado"},
+		{"id": "hacha", "tipo": "objeto_estatico"}
+	],
+	"scripts": ["scripts/lluvia_tropical.gd"]
+}

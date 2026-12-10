@@ -41,3 +41,7 @@ Todo activo descargado es CC0 y se registra con autor, licencia y URL en `unboun
 - Revisión visual exigida: estructura humana del personaje y densidad/escala de detalle del mundo.
 - Módulo Android (Compose + puente) y su compilación.
 - Kit de audio propio CC0 (`runtime/assets/audio/` está vacío).
+
+## App Android (Kotlin + Jetpack Compose)
+
+La carpeta [unbound-studio/android/](unbound-studio/android/) contiene la aplicación Android nativa (Kotlin 2.0 + Compose Material 3): un shell que lee los mismos `diseno.json` que ensambla el runtime (incluye el ejemplo Selva Salvaje como asset), muestra su ficha, animales, recetas y objetivo, y detecta el puente con el runtime Godot (`godot-lib.aar`). El workflow `build-android.yml` compila el APK debug en CI y lo publica como artefacto. Detalles de las dos fases en [unbound-studio/android/README.md](unbound-studio/android/README.md).
