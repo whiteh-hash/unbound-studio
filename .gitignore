@@ -1,0 +1,21 @@
+# Entorno local del sandbox (no forma parte del proyecto)
+.toolchain/
+work/
+download/
+upload/
+skills/
+*.log
+
+# Caches generadas
+.godot/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Binarios regenerables: los reconstruye CI con
+#   python3 scripts/fetch_polyhaven_kit.py --outdir unbound-studio/runtime/assets
+# y las capturas con scripts/capturas_runtime.sh
+unbound-studio/runtime/assets/textures/
+unbound-studio/runtime/assets/hdris/
+unbound-studio/runtime/assets/models/
+unbound-studio/docs/evidencias/*.png

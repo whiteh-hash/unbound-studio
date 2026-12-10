@@ -1,0 +1,60 @@
+name: CI Runtime Godot
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'unbound-studio/**'
+      - 'scripts/**'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GODOT: ./Godot_v4.8-stable_linux.x86_64
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Descargar Godot 4.8-stable
+        run: |
+          curl -sL -o godot.zip https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip
+          unzip -q godot.zip
+          chmod +x "$GODOT"
+          "$GODOT" --version
+
+      - name: Kit de assets CC0 (Poly Haven)
+        run: python3 scripts/fetch_polyhaven_kit.py --outdir unbound-studio/runtime/assets
+
+      - name: Importar proyecto (headless)
+        run: timeout 600 "$GODOT" --headless --path unbound-studio/runtime --import 2>&1 | tail -n 25
+
+      - name: Suite de pruebas (180)
+        run: |
+          timeout 900 "$GODOT" --headless --path unbound-studio/runtime --fixed-fps 60 res://tests/pruebas.tscn > pruebas.log 2>&1
+          CODIGO=$?
+          tail -n 30 pruebas.log
+          INFORME="$HOME/.local/share/godot/app_userdata/Unbound Studio Runtime/informe_pruebas.json"
+          if [ -f "$INFORME" ]; then
+            mkdir -p unbound-studio/docs/evidencias
+            cp "$INFORME" unbound-studio/docs/evidencias/informe_pruebas_runtime.json
+          fi
+          python3 - <<'PY'
+          import json
+          d = json.load(open('unbound-studio/docs/evidencias/informe_pruebas_runtime.json'))
+          print(f"PRUEBAS: {d['aprobadas']} aprobadas en {d['duracion_ms']} ms (ok={d['ok']})")
+          assert d['ok'] is True, 'La suite reporta fallos'
+          PY
+          exit $CODIGO
+
+      - name: Publicar evidencias
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-runtime
+          path: |
+            unbound-studio/docs/evidencias/*.json
+            pruebas.log

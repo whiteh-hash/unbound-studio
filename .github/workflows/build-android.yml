@@ -1,0 +1,53 @@
+name: App Android
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'unbound-studio/**'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Comprobar si existe el módulo Android
+        id: modulo
+        run: |
+          if [ -f unbound-studio/android/settings.gradle.kts ]; then
+            echo "existe=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "existe=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Aviso (módulo pendiente)
+        if: steps.modulo.outputs.existe == 'false'
+        run: echo "::notice::El módulo Android (unbound-studio/android) aún no existe. Se creará en el siguiente hito; este job se omite."
+
+      - uses: actions/setup-java@v4
+        if: steps.modulo.outputs.existe == 'true'
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        if: steps.modulo.outputs.existe == 'true'
+        with:
+          gradle-version: '8.14.3'
+
+      - name: Compilar APK debug
+        if: steps.modulo.outputs.existe == 'true'
+        run: gradle -p unbound-studio/android assembleDebug --no-daemon
+
+      - name: Publicar APK
+        if: steps.modulo.outputs.existe == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug-apk
+          path: unbound-studio/android/app/build/outputs/apk/debug/*.apk
