@@ -1,0 +1,908 @@
+{
+	"aprobadas": 180,
+	"duracion_ms": 2247,
+	"ok": true,
+	"pruebas": [
+		{
+			"detalle": "Selva Salvaje",
+			"nombre": "diseno_nombre",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"madera\": 5, \"piedra\": 2 }",
+			"nombre": "diseno_receta_especificacion",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "diseno_animales",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "diseno_idiomas",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "diseno_mundo",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "diseno_sin_errores",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "diseno_minimo_valido",
+			"ok": true
+		},
+		{
+			"detalle": "tamano=512.0 recetas=0 scripts=0 avisos=10",
+			"nombre": "diseno_rellena_por_defecto",
+			"ok": true
+		},
+		{
+			"detalle": "[\"ficha.nombre es obligatorio\", \"plantilla no soportada: plataformas (solo supervivencia_mundo_abierto)\"]",
+			"nombre": "diseno_invalido_detectado",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "diseno_json_roto",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "diseno_receta_completa",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_datos",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "inventario_agregar",
+			"ok": true
+		},
+		{
+			"detalle": "3",
+			"nombre": "inventario_avisa_cambio",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "inventario_puede_pagar",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "inventario_paga_exacto",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "inventario_no_paga_sin_recursos",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "inventario_coste_invalido",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "inventario_quitar",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "inventario_guarda_y_carga",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "inventario_vacia",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_inventario",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "salud_recibe_dano",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "salud_muere_una_vez",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "salud_muerto_no_regenera",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "salud_cura_hasta_maximo",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "salud_porcentaje",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_salud",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "analisis_acepta_script_valido",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"clase\", \"mensaje\": \"«FileAccess» no está en la lista de clases permitidas\" }, { \"linea\": 3, \"codigo\": \"miembro\", \"mensaje\": \"Uso no permitido de «open»\" }, { \"linea\": 3, \"codigo\": \"cadena\", \"mensaje\": \"Cadena con ruta absoluta («/sdcard/datos.txt»)\" }]",
+			"nombre": "analisis_rechaza_archivo",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"miembro\", \"mensaje\": \"Uso no permitido de «load»\" }, { \"linea\": 3, \"codigo\": \"cadena\", \"mensaje\": \"Cadena con ruta o URL («res://modulo.gd»): los scripts no cargan rutas ni acceden a la red\" }]",
+			"nombre": "analisis_rechaza_cargaruta",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"miembro\", \"mensaje\": \"Uso no permitido de «get_tree»\" }]",
+			"nombre": "analisis_rechaza_arbol",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"clase\", \"mensaje\": \"«OS» no está en la lista de clases permitidas\" }, { \"linea\": 3, \"codigo\": \"miembro\", \"mensaje\": \"Uso no permitido de «shell_open»\" }, { \"linea\": 3, \"codigo\": \"cadena\", \"mensaje\": \"Cadena con ruta o URL («https://ejemplo.org»): los scripts no cargan rutas ni acceden a la red\" }]",
+			"nombre": "analisis_rechaza_proceso",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"clase\", \"mensaje\": \"«Expression» no está en la lista de clases permitidas\" }]",
+			"nombre": "analisis_rechaza_expresion",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"singleton\", \"mensaje\": \"«UbAssets» es un singleton no autorizado; usa la API pública Ub\" }]",
+			"nombre": "analisis_rechaza_singleton",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"cadena\", \"mensaje\": \"Cadena con ruta o URL («res://secreto.txt»): los scripts no cargan rutas ni acceden a la red\" }]",
+			"nombre": "analisis_rechaza_cadena_ruta",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"miembro\", \"mensaje\": \"Uso no permitido de «get_parent»\" }]",
+			"nombre": "analisis_rechaza_nodo_padre",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"miembro\", \"mensaje\": \"Uso no permitido de «set»\" }]",
+			"nombre": "analisis_rechaza_reflexion",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"miembro\", \"mensaje\": \"Uso no permitido de «script»\" }]",
+			"nombre": "analisis_rechaza_script",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"clase\", \"mensaje\": \"«DirAccess» no está en la lista de clases permitidas\" }, { \"linea\": 3, \"codigo\": \"miembro\", \"mensaje\": \"Uso no permitido de «open»\" }, { \"linea\": 3, \"codigo\": \"cadena\", \"mensaje\": \"Cadena con ruta o URL («user://»): los scripts no cargan rutas ni acceden a la red\" }]",
+			"nombre": "analisis_rechaza_directorio",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"clase\", \"mensaje\": \"«HTTPClient» no está en la lista de clases permitidas\" }]",
+			"nombre": "analisis_rechaza_http",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"linea\": 3, \"codigo\": \"clase\", \"mensaje\": \"«ConfigFile» no está en la lista de clases permitidas\" }]",
+			"nombre": "analisis_rechaza_fuera_de_lista",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"ruta\": \"scripts/lluvia_tropical.gd\" }",
+			"nombre": "ruta_normaliza",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "ruta_rechaza_espacios",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": false, \"error\": \"Ruta de script no válida\" }",
+			"nombre": "ruta_rechaza_../x.gd",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": false, \"error\": \"Los scripts van directamente en la carpeta scripts/\" }",
+			"nombre": "ruta_rechaza_/etc/x.gd",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": false, \"error\": \"Ruta de script no válida\" }",
+			"nombre": "ruta_rechaza_scripts/../x.gd",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": false, \"error\": \"Los scripts van directamente en la carpeta scripts/\" }",
+			"nombre": "ruta_rechaza_scripts/a/b.gd",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": false, \"error\": \"Ruta de script no válida\" }",
+			"nombre": "ruta_rechaza_a:b.gd",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "ruta_normaliza_res",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "ruta_normaliza_scripts",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "analisis_limite_de_tamano",
+			"ok": true
+		},
+		{
+			"detalle": "9 líneas, 201 bytes",
+			"nombre": "analisis_cuenta_lineas",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "analisis_permite_diccionario_get",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "analisis_rechaza_get_y_set_propios",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "analisis_rechaza_callable_por_nombre",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_analisis_de_scripts",
+			"ok": true
+		},
+		{
+			"detalle": "12",
+			"nombre": "assets_catalogo",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "assets_todos_con_licencia_autor_y_fuente",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "assets_creditos_listos",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "assets_textura_carga",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "assets_material_pbr",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "assets_falta_registrada",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "assets_arbol_con_material",
+			"ok": true
+		},
+		{
+			"detalle": "0",
+			"nombre": "assets_arbol_pocas_llamadas_de_dibujo",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "assets_roca_con_material",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "assets_bloque_con_material",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "assets_vegetacion",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "assets_modelo_gltf",
+			"ok": true
+		},
+		{
+			"detalle": "3348",
+			"nombre": "assets_modelo_triangulos",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "assets_cielo_hdri",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_assets",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "ciclo_mediodia_mas_alto_que_medianoche",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "ciclo_fases",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "calidad_nivel_inicial",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "calidad_nivel_0",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "calidad_nivel_1",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "calidad_nivel_2",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "calidad_nivel_3",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "calidad_nivel_4",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "calidad_la_minima_reduce_distancia",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_ciclo_y_calidad",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"errores\": [], \"avisos\": [\"duracion_min no válido o ausente; se usa 12.0\", \"inicio no válido o ausente; se usa 8.5\"], \"nombre\": \"Selva Salvaje\" }",
+			"nombre": "proyecto_cargado",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"ranura\": 0, \"cargado\": {  } }",
+			"nombre": "partida_montada",
+			"ok": true
+		},
+		{
+			"detalle": "129 celdas, 64 bloques",
+			"nombre": "mundo_terreno_generado",
+			"ok": true
+		},
+		{
+			"detalle": "y=9.22 terreno=9.22",
+			"nombre": "mundo_jugador_en_el_suelo",
+			"ok": true
+		},
+		{
+			"detalle": "134 árboles, 86 rocas",
+			"nombre": "mundo_recursos_sembrados",
+			"ok": true
+		},
+		{
+			"detalle": "7",
+			"nombre": "mundo_animales_del_diseno",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "mundo_sin_mallas_sin_material",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "mundo_script_de_ejemplo_cargado",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "mundo_zona_de_arranque_despejada",
+			"ok": true
+		},
+		{
+			"detalle": "0.033 min en 2 s",
+			"nombre": "mundo_el_tiempo_avanza",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "mundo_hud_actualizada",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_mundo",
+			"ok": true
+		},
+		{
+			"detalle": "0 -> 1",
+			"nombre": "recolecta_madera",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "recoleccion_nodo_pierde_vida_arbol",
+			"ok": true
+		},
+		{
+			"detalle": "0 -> 1",
+			"nombre": "recolecta_piedra",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "recoleccion_nodo_pierde_vida_roca",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "recoleccion_sin_objetivo_no_entrega",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_recoleccion",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"activo\": true, \"receta\": \"muro_madera\", \"valido\": true, \"motivo\": \"\", \"faltante\": {  }, \"rotacion\": 0, \"posicion\": [0.0, 9.22119331359863, -2.0] } / { \"ok\": true, \"receta\": \"muro_madera\", \"coste\": { \"madera\": 5, \"piedra\": 2 }, \"restante\": { \"madera\": 16, \"piedra\": 19 }, \"posicion\": [0.0, 9.22119331359863, -2.0] }",
+			"nombre": "construccion_coloca",
+			"ok": true
+		},
+		{
+			"detalle": "madera 21 -> 16, piedra 21 -> 19",
+			"nombre": "construccion_descuento_exacto",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "construccion_existe",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": false, \"motivo\": \"no_se_puede_colocar\" }",
+			"nombre": "construccion_no_se_solapa",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "construccion_cierra",
+			"ok": true
+		},
+		{
+			"detalle": "faltan_recursos",
+			"nombre": "construccion_sin_recursos_avisa",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_construccion",
+			"ok": true
+		},
+		{
+			"detalle": "[\"patrullar\", \"detectar\", \"acechar\", \"aviso_y_tension\", \"atacar\"]",
+			"nombre": "depredador_detecta",
+			"ok": true
+		},
+		{
+			"detalle": "[\"patrullar\", \"detectar\", \"acechar\", \"aviso_y_tension\", \"atacar\"]",
+			"nombre": "depredador_acecha",
+			"ok": true
+		},
+		{
+			"detalle": "ataques: 2, estados: [\"patrullar\", \"detectar\", \"acechar\", \"aviso_y_tension\", \"atacar\"]",
+			"nombre": "depredador_ataca",
+			"ok": true
+		},
+		{
+			"detalle": "[\"patrullar\", \"detectar\", \"acechar\", \"aviso_y_tension\", \"atacar\"]",
+			"nombre": "depredador_aviso_y_tension",
+			"ok": true
+		},
+		{
+			"detalle": "huir",
+			"nombre": "presa_huye",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_depredador",
+			"ok": true
+		},
+		{
+			"detalle": "{  } vs {  }",
+			"nombre": "guardado_carga_inventario",
+			"ok": true
+		},
+		{
+			"detalle": "(0.0, 9.221602, 0.0)",
+			"nombre": "guardado_carga_posicion",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "guardado_carga_apoya_en_el_terreno",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "guardado_carga_construcciones",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "guardado_tres_ranuras",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "guardado_ranura_vacia_avisa",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "guardado_script_del_agente",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "pausa_detiene_el_juego",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "pausa_no_avanza_el_tiempo",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "pausa_se_reanuda",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_guardado",
+			"ok": true
+		},
+		{
+			"detalle": "[\"data_get\", \"data_set\", \"game_errors\", \"game_state\", \"game_stop\", \"runtime_info\", \"template_apply\", \"world_info\", \"world_set\"]",
+			"nombre": "herramientas_fase_de_diseno",
+			"ok": true
+		},
+		{
+			"detalle": "[\"game_capture\", \"game_errors\", \"game_input\", \"game_run\", \"game_state\", \"game_stop\", \"game_verify\", \"runtime_info\"]",
+			"nombre": "herramientas_fase_de_verificacion",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "herramientas_el_agente_no_ve_todo",
+			"ok": true
+		},
+		{
+			"detalle": "24",
+			"nombre": "herramientas_descriptores_completos",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"ruta\": \"mundo.tamano\", \"valor\": 512.0, \"herramienta\": \"data_get\", \"duracion_ms\": 0 }",
+			"nombre": "herramienta_data_get",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"ruta\": \"recetas.muro_madera.piedra\", \"valor\": 3.0, \"reiniciado\": false, \"herramienta\": \"data_set\", \"duracion_ms\": 1 } | { \"ok\": true, \"ruta\": \"recetas.muro_madera.piedra\", \"valor\": 3.0, \"herramienta\": \"data_get\", \"duracion_ms\": 0 } | disco={ \"muro_madera\": { \"madera\": 5.0, \"piedra\": 3.0 }, \"refugio\": { \"madera\": 20.0, \"piedra\": 8.0 } }",
+			"nombre": "herramienta_data_set",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": false, \"error\": { \"codigo\": \"diseno_invalido\", \"mensaje\": \"El cambio deja el diseño inválido; no se ha aplicado\", \"detalles\": { \"problemas\": [\"ficha.nombre es obligatorio\"] } }, \"herramienta\": \"data_set\", \"duracion_ms\": 0 }",
+			"nombre": "herramienta_data_set_invalido_no_se_aplica",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "herramienta_argumento_faltante",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "herramienta_argumento_invalido",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "herramienta_desconocida",
+			"ok": true
+		},
+		{
+			"detalle": "9.18 -> 11.71",
+			"nombre": "herramienta_world_sculpt",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "herramienta_world_sculpt_se_guarda",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "herramienta_world_paint",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "herramienta_world_paint_capa_invalida",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"id\": \"entidad_230\", \"tipo\": \"roca\", \"posicion\": [6.0, 9.22880077362061, 6.0], \"herramienta\": \"entity_create\", \"duracion_ms\": 0 }",
+			"nombre": "herramienta_entity_create_y_list",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "herramienta_entity_get",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "herramienta_entity_move",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"id\": \"entidad_231\", \"aplicados\": [\"velocidad\", \"radio_deteccion\"], \"herramienta\": \"entity_set\", \"duracion_ms\": 1 }",
+			"nombre": "herramienta_entity_set",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "herramienta_entity_delete",
+			"ok": true
+		},
+		{
+			"detalle": "[{ \"id\": \"entidad_231\", \"parametros\": { \"comportamiento\": \"manada\", \"especie\": \"lobo\", \"radio_deteccion\": 20.0, \"velocidad\": 4.0 }, \"posicion\": [-40.0, 9.10221004486084, -40.0], \"tipo\": \"animal\" }]",
+			"nombre": "herramientas_guardan_el_diseno",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"mundo\": { \"tamano\": 512.0, \"bioma\": \"selva\", \"relieve\": 18.0, \"semilla\": 1275496790, \"celda\": 4.0 }, \"muestra\": [{ \"x\": -30.0, \"z\": -30.0, \"altura\": 9.1, \"capa\": \"hierba\" }, { \"x\": -15.0, \"z\": -30.0, \"altura\": 9.1, \"capa\": \"hierba\" }, { \"x\": 0.0, \"z\": -30.0, \"altura\": 9.1, \"capa\": \"hi",
+			"nombre": "herramienta_world_info",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"estado\": { \"nombre\": \"Selva Salvaje\", \"montado\": true, \"pausado\": false, \"jugador\": { \"posicion\": [0.0, 9.2, 0.0], \"salud\": 100.0, \"salud_maxima\": 100.0, \"inventario\": {  } }, \"tiempo\": { \"hora\": 8.88, \"dia\": 1, \"fase\": \"dia\", \"minutos_jugados\": 0.2 }, \"objetivo\": { \"actual\": 0, \"obje",
+			"nombre": "herramienta_game_state",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"errores\": [], \"herramienta\": \"game_errors\", \"duracion_ms\": 0 }",
+			"nombre": "herramienta_game_errors",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"accion\": \"mirar\", \"herramienta\": \"game_input\", \"duracion_ms\": 0 }",
+			"nombre": "herramienta_game_input",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": false, \"error\": { \"codigo\": \"sin_render\", \"mensaje\": \"No se pudo capturar la imagen\", \"detalles\": { \"ok\": false, \"motivo\": \"sin_render\" } }, \"herramienta\": \"game_capture\", \"duracion_ms\": 1 }",
+			"nombre": "herramienta_game_capture_sin_render_avisa",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"godot\": { \"major\": 4, \"minor\": 8, \"patch\": 0, \"hex\": 264192, \"status\": \"stable\", \"build\": \"official\", \"hash\": \"6b1d9928daae3867beddb1110a99468b4b09cf34\", \"timestamp\": 0, \"string\": \"4.8-stable (official)\" }, \"version\": \"0.2.0\", \"proyecto\": \"Selva Salvaje\", \"montado\": true, \"assets\": 12, \"errores\": 0, \"herramienta\": \"runtime_info\", \"duracion_ms\": 0 }",
+			"nombre": "herramienta_runtime_info",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_herramientas",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"codigo\": \"analisis\", \"mensaje\": \"El script usa API que no está permitida y no se ha guardado\", \"detalles\": { \"problemas\": [{ \"linea\": 3, \"codigo\": \"clase\", \"mensaje\": \"«FileAccess» no está en la lista de clases permitidas\" }, { \"linea\": 3, \"codigo\": \"miembro\", \"mensaje\": \"Uso no permitido de «open»\" }, { \"linea\": 3, \"codigo\": \"cadena\", \"mensaje\": \"Cadena con ruta absoluta («/sdcard/x.txt»)\" }] } }",
+			"nombre": "script_rechazado_por_analisis",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "script_ruta_invalida",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"ruta\": \"scripts/marcador.gd\", \"lineas\": 12, \"cargado\": true, \"herramienta\": \"script_write\", \"duracion_ms\": 9 }",
+			"nombre": "script_valido_escrito_y_cargado",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "script_del_agente_arranca",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "script_read",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "script_anotado_en_el_diseno",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"codigo\": \"compilacion\", \"mensaje\": \"El script se ha guardado pero no compila\", \"detalles\": { \"ok\": false, \"error\": \"compilacion\", \"codigo_error\": 43, \"ruta\": \"scripts/marcador.gd\" } }",
+			"nombre": "script_con_error_no_se_carga",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "script_list",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "script_reescrito_en_caliente",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_script_del_agente",
+			"ok": true
+		},
+		{
+			"detalle": "{\"duracion_ms\":0,\"herramienta\":\"data_get\",\"id\":\"0000000000001_0001\",\"ok\":true,\"ruta\":\"ficha.nombre\",\"valor\":\"Selva Salvaje\"}",
+			"nombre": "puente_peticion_y_respuesta",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "puente_consume_la_peticion",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "puente_eventos",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_puente",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "menu_arranque",
+			"ok": true
+		},
+		{
+			"detalle": "[\"Jugar\", \"Continuar\", \"Opciones\", \"Créditos\", \"Salir\"]",
+			"nombre": "menu_principal_botones",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "menu_opciones",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "menu_opciones_cambia_idioma",
+			"ok": true
+		},
+		{
+			"detalle": "[\"Play\", \"Continue\", \"Options\", \"Credits\", \"Quit\"]",
+			"nombre": "menu_traducido_al_ingles",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "menu_creditos",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "menu_ranuras",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "menu_pausa",
+			"ok": true
+		},
+		{
+			"detalle": "{ \"ok\": true, \"ruta\": \"user://pruebas/selva-salvaje/problemas.json\", \"total\": 1 }",
+			"nombre": "menu_reportar_problema",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "menu_reanudar",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "menu_derrota",
+			"ok": true
+		},
+		{
+			"detalle": "",
+			"nombre": "menu_vuelve_al_menu",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_menus",
+			"ok": true
+		},
+		{
+			"detalle": "10/10 · documento_valido:ok, menu_principal:ok, entra_en_partida:ok, corre_60_segundos_sin_errores:ok, recolecta_madera:ok, recolecta_piedra:ok, construye_con_coste_exacto:ok, depredador_detecta_acecha_ataca:ok, sin_mallas_sin_material:ok, guardar_y_cargar_restauran:ok",
+			"nombre": "verificacion_8_3_completa",
+			"ok": true
+		},
+		{
+			"detalle": "[]",
+			"nombre": "sin_errores_del_motor_verificacion_8_3",
+			"ok": true
+		}
+	],
+	"total": 180
+}

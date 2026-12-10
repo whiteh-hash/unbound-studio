@@ -1,0 +1,69 @@
+{
+	"capturas": [
+		{
+			"alto": 412,
+			"ancho": 915,
+			"ok": true,
+			"ruta": "/home/z/my-project/work/capturas/01_arranque.png"
+		},
+		{
+			"alto": 412,
+			"ancho": 915,
+			"ok": true,
+			"ruta": "/home/z/my-project/work/capturas/02_menu.png"
+		},
+		{
+			"alto": 412,
+			"ancho": 915,
+			"ok": true,
+			"ruta": "/home/z/my-project/work/capturas/03_opciones.png"
+		},
+		{
+			"alto": 412,
+			"ancho": 915,
+			"ok": true,
+			"ruta": "/home/z/my-project/work/capturas/04_creditos.png"
+		},
+		{
+			"alto": 412,
+			"ancho": 915,
+			"ok": true,
+			"ruta": "/home/z/my-project/work/capturas/05_partida.png"
+		},
+		{
+			"alto": 412,
+			"ancho": 915,
+			"ok": true,
+			"ruta": "/home/z/my-project/work/capturas/06_construccion.png"
+		},
+		{
+			"alto": 412,
+			"ancho": 915,
+			"ok": true,
+			"ruta": "/home/z/my-project/work/capturas/07_recoleccion.png"
+		},
+		{
+			"alto": 412,
+			"ancho": 915,
+			"ok": true,
+			"ruta": "/home/z/my-project/work/capturas/08_depredador.png"
+		},
+		{
+			"alto": 412,
+			"ancho": 915,
+			"ok": true,
+			"ruta": "/home/z/my-project/work/capturas/09_noche.png"
+		},
+		{
+			"alto": 412,
+			"ancho": 915,
+			"ok": true,
+			"ruta": "/home/z/my-project/work/capturas/10_pausa.png"
+		}
+	],
+	"carpeta": "/home/z/my-project/work/capturas",
+	"depredador_detectado": true,
+	"errores": [],
+	"errores_del_motor": [],
+	"ok": true
+}

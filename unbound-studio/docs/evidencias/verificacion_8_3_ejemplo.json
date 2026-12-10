@@ -1,0 +1,64 @@
+{
+	"aprobadas": 10,
+	"ayudas": [
+		"ha aportado 4 de madera para la construcción",
+		"ha aportado 1 de piedra para la construcción",
+		"ha colocado un tigre a 18 m mirando al jugador"
+	],
+	"comprobaciones": [
+		{
+			"detalle": "Sin errores",
+			"nombre": "documento_valido",
+			"ok": true
+		},
+		{
+			"detalle": "Pantalla de arranque y botones: Jugar, Continuar, Opciones, Créditos, Salir",
+			"nombre": "menu_principal",
+			"ok": true
+		},
+		{
+			"detalle": "Partida montada",
+			"nombre": "entra_en_partida",
+			"ok": true
+		},
+		{
+			"detalle": "60.0 s de juego, 0 errores",
+			"nombre": "corre_60_segundos_sin_errores",
+			"ok": true
+		},
+		{
+			"detalle": "madera: 0 -> 1",
+			"nombre": "recolecta_madera",
+			"ok": true
+		},
+		{
+			"detalle": "piedra: 0 -> 1",
+			"nombre": "recolecta_piedra",
+			"ok": true
+		},
+		{
+			"detalle": "muro_madera: madera 5 -> 0, piedra 2 -> 0",
+			"nombre": "construye_con_coste_exacto",
+			"ok": true
+		},
+		{
+			"detalle": "Estados vistos: [\"patrullar\", \"detectar\", \"acechar\", \"atacar\"]; ataques recibidos: 2; salud final: 100",
+			"nombre": "depredador_detecta_acecha_ataca",
+			"ok": true
+		},
+		{
+			"detalle": "0 superficies sin material",
+			"nombre": "sin_mallas_sin_material",
+			"ok": true
+		},
+		{
+			"detalle": "Inventario igual, posición igual, construcciones 1",
+			"nombre": "guardar_y_cargar_restauran",
+			"ok": true
+		}
+	],
+	"duracion_ms": 1754,
+	"errores": [],
+	"ok": true,
+	"total": 10
+}

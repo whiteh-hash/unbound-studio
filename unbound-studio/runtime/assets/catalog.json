@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "assets": {
+    "suelo_hierba": {
+      "id": "suelo_hierba",
+      "tipo": "textura",
+      "fuente": "polyhaven",
+      "origen": "forest_ground_04",
+      "autor": "Rob Tuytel, Rico Cilliers",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/forest_ground_04",
+      "ruta": [
+        "textures/forest_ground_04_diff_1k.jpg",
+        "textures/forest_ground_04_nor_gl_1k.jpg"
+      ],
+      "tamano": 2440711,
+      "triangulos": 0,
+      "etiquetas": [
+        "rough",
+        "uneven",
+        "stones",
+        "ground",
+        "forest",
+        "dry",
+        "brown",
+        "gravel"
+      ],
+      "estilo": "realista"
+    },
+    "suelo_tierra": {
+      "id": "suelo_tierra",
+      "tipo": "textura",
+      "fuente": "polyhaven",
+      "origen": "brown_mud_leaves_01",
+      "autor": "Rob Tuytel",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/brown_mud_leaves_01",
+      "ruta": [
+        "textures/brown_mud_leaves_01_diff_1k.jpg",
+        "textures/brown_mud_leaves_01_nor_gl_1k.jpg"
+      ],
+      "tamano": 2693025,
+      "triangulos": 0,
+      "etiquetas": [
+        "grass",
+        "mud",
+        "moss",
+        "stones",
+        "orange",
+        "forest"
+      ],
+      "estilo": "realista"
+    },
+    "suelo_roca": {
+      "id": "suelo_roca",
+      "tipo": "textura",
+      "fuente": "polyhaven",
+      "origen": "rock_face_03",
+      "autor": "Dario Barresi, Rico Cilliers",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/rock_face_03",
+      "ruta": [
+        "textures/rock_face_03_diff_1k.jpg",
+        "textures/rock_face_03_nor_gl_1k.jpg"
+      ],
+      "tamano": 2073870,
+      "triangulos": 0,
+      "etiquetas": [
+        "rough",
+        "rock",
+        "cliff",
+        "uneven",
+        "weathered",
+        "wall",
+        "cracked",
+        "stone"
+      ],
+      "estilo": "realista"
+    },
+    "corteza": {
+      "id": "corteza",
+      "tipo": "textura",
+      "fuente": "polyhaven",
+      "origen": "palm_tree_bark",
+      "autor": "Dimitrios Savva, Rico Cilliers",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/palm_tree_bark",
+      "ruta": [
+        "textures/palm_tree_bark_diff_1k.jpg",
+        "textures/palm_tree_bark_nor_gl_1k.jpg"
+      ],
+      "tamano": 3489586,
+      "triangulos": 0,
+      "etiquetas": [
+        "seaside",
+        "palm",
+        "tree",
+        "bark",
+        "damaged",
+        "forest",
+        "tropical",
+        "nature"
+      ],
+      "estilo": "realista"
+    },
+    "muro_piedra": {
+      "id": "muro_piedra",
+      "tipo": "textura",
+      "fuente": "polyhaven",
+      "origen": "rock_wall_05",
+      "autor": "Dario Barresi, Charlotte Baglioni",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/rock_wall_05",
+      "ruta": [
+        "textures/rock_wall_05_diff_1k.jpg",
+        "textures/rock_wall_05_nor_gl_1k.jpg"
+      ],
+      "tamano": 2090245,
+      "triangulos": 0,
+      "etiquetas": [
+        "uneven",
+        "rough",
+        "weathered",
+        "stones",
+        "worn",
+        "discolored",
+        "rocks",
+        "wall"
+      ],
+      "estilo": "realista"
+    },
+    "muro_madera": {
+      "id": "muro_madera",
+      "tipo": "textura",
+      "fuente": "polyhaven",
+      "origen": "wood_plank_wall",
+      "autor": "Dimitrios Savva",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/wood_plank_wall",
+      "ruta": [
+        "textures/wood_plank_wall_diff_1k.jpg",
+        "textures/wood_plank_wall_nor_gl_1k.jpg"
+      ],
+      "tamano": 1182178,
+      "triangulos": 0,
+      "etiquetas": [
+        "planks",
+        "varnished",
+        "dusty",
+        "dirty",
+        "brown",
+        "wood",
+        "cabin"
+      ],
+      "estilo": "realista"
+    },
+    "suelo_madera": {
+      "id": "suelo_madera",
+      "tipo": "textura",
+      "fuente": "polyhaven",
+      "origen": "wood_planks",
+      "autor": "Amal Kumar",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/wood_planks",
+      "ruta": [
+        "textures/wood_planks_diff_1k.jpg",
+        "textures/wood_planks_nor_gl_1k.jpg"
+      ],
+      "tamano": 1261966,
+      "triangulos": 0,
+      "etiquetas": [
+        "rough",
+        "weathered",
+        "old",
+        "discolored",
+        "wood",
+        "floor",
+        "wooden planks",
+        "wooden flooring "
+      ],
+      "estilo": "realista"
+    },
+    "hojas": {
+      "id": "hojas",
+      "tipo": "textura",
+      "fuente": "polyhaven",
+      "origen": "forest_leaves_04",
+      "autor": "Rob Tuytel",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/forest_leaves_04",
+      "ruta": [
+        "textures/forest_leaves_04_diff_1k.jpg",
+        "textures/forest_leaves_04_nor_gl_1k.jpg"
+      ],
+      "tamano": 1005419,
+      "triangulos": 0,
+      "etiquetas": [
+        "leaves",
+        "nature",
+        "ground",
+        "dirt",
+        "debris",
+        "dry",
+        "autumn",
+        "sticks"
+      ],
+      "estilo": "realista"
+    },
+    "cielo_despejado": {
+      "id": "cielo_despejado",
+      "tipo": "cielo",
+      "fuente": "polyhaven",
+      "origen": "kloofendal_43d_clear",
+      "autor": "Greg Zaal",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/kloofendal_43d_clear",
+      "ruta": [
+        "hdris/kloofendal_43d_clear_1k.hdr"
+      ],
+      "tamano": 1522032,
+      "triangulos": 0,
+      "etiquetas": [
+        "sun",
+        "grass",
+        "rock",
+        "hilltop",
+        "view"
+      ],
+      "estilo": "realista"
+    },
+    "cielo_selva": {
+      "id": "cielo_selva",
+      "tipo": "cielo",
+      "fuente": "polyhaven",
+      "origen": "rainforest_trail",
+      "autor": "Dimitrios Savva, Jarod Guest",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/rainforest_trail",
+      "ruta": [
+        "hdris/rainforest_trail_1k.hdr"
+      ],
+      "tamano": 1956135,
+      "triangulos": 0,
+      "etiquetas": [
+        "tree",
+        "forest",
+        "planks",
+        "path",
+        "bush",
+        "rock",
+        "walkway"
+      ],
+      "estilo": "realista"
+    },
+    "helecho": {
+      "id": "helecho",
+      "tipo": "modelo",
+      "fuente": "polyhaven",
+      "origen": "fern_02",
+      "autor": "Rob Tuytel, Rico Cilliers",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/fern_02",
+      "ruta": [
+        "models/fern_02/fern_02_1k.gltf",
+        "models/fern_02/textures/fern_02_arm_1k.jpg",
+        "models/fern_02/textures/fern_02_diff_1k.jpg",
+        "models/fern_02/textures/fern_02_nor_gl_1k.jpg",
+        "models/fern_02/fern_02.bin"
+      ],
+      "tamano": 1146361,
+      "triangulos": 6232,
+      "etiquetas": [
+        "plant",
+        "fern",
+        "foliage",
+        "jungle",
+        "shrub",
+        "bush",
+        "leaf",
+        "leaves"
+      ],
+      "estilo": "realista"
+    },
+    "hacha": {
+      "id": "hacha",
+      "tipo": "modelo",
+      "fuente": "polyhaven",
+      "origen": "wooden_axe",
+      "autor": "Ulan Cabanilla",
+      "licencia": "CC0",
+      "url": "https://polyhaven.com/a/wooden_axe",
+      "ruta": [
+        "models/wooden_axe/wooden_axe_1k.gltf",
+        "models/wooden_axe/textures/wooden_axe_arm_1k.jpg",
+        "models/wooden_axe/wooden_axe.bin",
+        "models/wooden_axe/textures/wooden_axe_diff_1k.jpg",
+        "models/wooden_axe/textures/wooden_axe_nor_gl_1k.jpg"
+      ],
+      "tamano": 2030240,
+      "triangulos": 3348,
+      "etiquetas": [
+        "tool",
+        "axe",
+        "weapon",
+        "sharp",
+        "lumberjack",
+        "forestry",
+        "forestry tools",
+        "chopping"
+      ],
+      "estilo": "realista"
+    }
+  },
+  "rechazados": [
+    {
+      "id": "roca_grande",
+      "fuente": "polyhaven",
+      "origen": "boulder_01",
+      "triangulos": 123976,
+      "tamano_mb": null,
+      "motivo": "supera el presupuesto de triángulos para móvil"
+    },
+    {
+      "id": "arbol_isla",
+      "fuente": "polyhaven",
+      "origen": "island_tree_02",
+      "triangulos": 1762064,
+      "tamano_mb": null,
+      "motivo": "supera el presupuesto de triángulos para móvil"
+    }
+  ]
+}
